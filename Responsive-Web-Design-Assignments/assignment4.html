@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Gallery</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            font-family: Arial;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Travel Gallery</h1>
+
+    <div class="gallery">
+
+        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e"
+             alt="Kyoto, Japan">
+
+        <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff"
+             alt="Santorini, Greece">
+
+        <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7"
+             alt="Interlaken, Switzerland">
+
+        <img src="https://images.unsplash.com/photo-1514890547357-a9ee288728e0"
+             alt="Venice, Italy">
+
+        <img src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70"
+             alt="Marrakech, Morocco">
+
+        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4"
+             alt="Ubud, Bali">
+
+    </div>
+
+</body>
+</html>

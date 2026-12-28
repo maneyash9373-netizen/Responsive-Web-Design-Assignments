@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hero Section</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+            margin: 20px;
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 30px;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            font-size: clamp(1.6rem, 4vw, 2.6rem);
+        }
+
+        .hero img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        button {
+            background: royalblue;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero {
+                grid-template-columns: 1fr;
+            }
+
+            .hero__img {
+                order: -1;
+            }
+
+            button {
+                display: block;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="hero">
+
+        <div>
+            <h1>Build sites that work on every device.</h1>
+
+            <p>
+                Learn responsive design step by step.
+                Learn media queries, fluid grids,
+                flexible images and modern layouts
+                with Flexbox and Grid.
+            </p>
+
+            <button>Get Started</button>
+        </div>
+
+        <div class="hero__img">
+            <img
+                src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d"
+                alt="Developer Workspace">
+        </div>
+
+    </div>
+
+</body>
+</html>

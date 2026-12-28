@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+            margin: 20px;
+        }
+
+        .profile {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+        }
+
+        .profile img {
+            width: 220px;
+            border-radius: 50%;
+        }
+
+        h1 {
+            font-size: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .profile img {
+                width: 150px;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .profile {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="profile">
+        <img src="photo.jpeg"
+             onerror="this.src='https://picsum.photos/seed/profile/300'"
+             alt="Profile">
+
+        <div>
+            <h1>Yash Mane</h1>
+            <h3>Front-End Developer</h3>
+            <p>
+                I build clean and responsive websites using
+                HTML, CSS and JavaScript. I love learning
+                new web development technologies.
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
